@@ -8,6 +8,12 @@ import java.io.File;
 public class MCEFProvidedResourceManager extends MCEFDownloadManager {
     private final File path;
 
+    public MCEFProvidedResourceManager(File path, String[] hosts, String releaseTag, String javaCefCommitHash, MCEFPlatform platform, File directory) {
+        super(hosts, releaseTag, javaCefCommitHash, platform, directory);
+
+        this.path = path;
+    }
+
     public MCEFProvidedResourceManager(File path, String[] hosts, String javaCefCommitHash, MCEFPlatform platform, File directory) {
         super(hosts, javaCefCommitHash, platform, directory);
 

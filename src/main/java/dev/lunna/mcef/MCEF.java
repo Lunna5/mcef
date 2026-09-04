@@ -22,7 +22,6 @@
 package dev.lunna.mcef;
 
 import dev.lunna.mcef.cef.*;
-import net.ccbluex.liquidbounce.mcef.cef.*;
 import net.minecraft.client.Minecraft;
 import org.cef.browser.CefRequestContext;
 import org.jspecify.annotations.NullMarked;

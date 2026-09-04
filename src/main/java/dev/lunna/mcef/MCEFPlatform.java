@@ -41,6 +41,17 @@ public enum MCEFPlatform {
         return name().toLowerCase(Locale.ENGLISH);
     }
 
+    public String getArchiveFileName() {
+        return switch (this) {
+            case LINUX_AMD64 -> "linux-amd64.tar.gz";
+            case LINUX_ARM64 -> "linux-arm64.tar.gz";
+            case WINDOWS_AMD64 -> "windows-amd64.tar.gz";
+            case WINDOWS_ARM64 -> "windows-arm64.tar.gz";
+            case MACOS_AMD64 -> "macosx-amd64.tar.gz";
+            case MACOS_ARM64 -> "macosx-arm64.tar.gz";
+        };
+    }
+
     public boolean isLinux() {
         return switch (this) {
             case LINUX_AMD64, LINUX_ARM64 -> true;

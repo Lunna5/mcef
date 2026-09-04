@@ -32,13 +32,9 @@ import java.util.Objects;
 
 public class MCEFSettings {
 
-    private List<String> hosts = new ArrayList<>(Arrays.asList(
-            // Cloudflare Certificate
-            "https://api.liquidbounce.net/api/v3/resource",
-            // Let's Encrypt Certificate
-            "https://api.ccbluex.net/api/v3/resource",
-            // No SSL
-            "http://nossl.api.liquidbounce.net/api/v3/resource"
+    private String releaseTag = "1.0.2";
+    private List<String> hosts = new ArrayList<>(List.of(
+            "https://github.com/Lunna5/jcefbuild"
     ));
     private String userAgent = null;
     private List<String> cefSwitches = new ArrayList<>(Arrays.asList(
@@ -52,6 +48,14 @@ public class MCEFSettings {
 
     private MultiPartDownloadConfig multiPartDownloadConfig = MultiPartDownloadConfig.DEFAULT;
     private @Nullable OkHttpClient okHttpClient = null;
+
+    public String getReleaseTag() {
+        return releaseTag;
+    }
+
+    public void setReleaseTag(String releaseTag) {
+        this.releaseTag = Objects.requireNonNull(releaseTag, "releaseTag");
+    }
 
     public List<String> getHosts() {
         return hosts;
