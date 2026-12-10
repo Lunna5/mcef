@@ -11,7 +11,7 @@
 
 package dev.lunna.mcef.cef;
 
-import com.mojang.blaze3d.opengl.GlStateManager;
+import com.mojang.renderpearl.backend.opengl.GlStateManager;
 import dev.lunna.mcef.MCEF;
 import dev.lunna.mcef.utils.EglUtils;
 import org.cef.handler.CefAcceleratedPaintInfo;
