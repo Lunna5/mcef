@@ -44,7 +44,7 @@ import org.lwjgl.system.MemoryUtil;
 import java.awt.*;
 import java.nio.ByteBuffer;
 
-import static net.ccbluex.liquidbounce.mcef.MCEF.mc;
+import static dev.lunna.mcef.MCEF.mc;
 
 /**
  * An instance of an "Off-screen rendered" Chromium web browser.
